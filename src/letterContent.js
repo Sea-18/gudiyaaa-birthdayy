@@ -2,8 +2,8 @@
 // Keep each paragraph as a separate quoted string in the array.
 export const letterContent = {
   kicker: "A LITTLE SOMETHING, JUST FOR PAHHULLL",
-  introTitle: "Before you enter…",
-  introText: "There is one small letter waiting for you.",
+  introTitle: "CLICKKK KROO HEHE",
+  introText: "Something is Waitinggg.",
   openButton: "Open your letter 💌",
   openingLabel: "Opening your letter…",
   whisper: "A little patience…",
