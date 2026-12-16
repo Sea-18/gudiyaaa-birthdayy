@@ -1,0 +1,28 @@
+.cursor-heart {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 9999;
+  pointer-events: none;
+  user-select: none;
+  font-size: 18px;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 0 6px rgba(210, 155, 255, .7));
+  animation: heartFloat .9s linear forwards;
+}
+
+@keyframes heartFloat {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -90px) scale(.2) rotate(20deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-heart { animation-duration: .01ms; }
+}
