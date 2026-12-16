@@ -13,7 +13,7 @@ export default function HeartCursor() {
 
       const heart = document.createElement("span");
       heart.className = "cursor-heart";
-      heart.textContent = "💜";
+      heart.textContent = "🩷";
       heart.style.left = `${event.clientX}px`;
       heart.style.top = `${event.clientY}px`;
       document.body.appendChild(heart);
