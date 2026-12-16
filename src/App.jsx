@@ -4,8 +4,31 @@ import HeartCursor from "./HeartCursor.jsx";
 
 const OPENING_MS = 2100;
 
+function Rain({ weather }) {
+  if (weather !== "rain") return null;
+
+  return (
+    <div className="rain" aria-hidden="true">
+      {Array.from({ length: 120 }).map((_, i) => (
+        <span
+          key={i}
+          className="drop"
+          style={{
+            left: `${Math.random() * 100}%`,
+            height: `${12 + Math.random() * 16}px`,
+            animationDelay: `${Math.random() * 5}s`,
+            animationDuration: `${0.8 + Math.random() * 0.8}s`,
+            opacity: `${0.25 + Math.random() * 0.4}`,
+          }}
+        />
+      ))}
+    </div>
+  );
+}
+
 export default function App() {
   const [phase, setPhase] = useState("closed");
+  const [weather, setWeather] = useState("clear");
   const timer = useRef(null);
 
   useEffect(() => () => window.clearTimeout(timer.current), []);
@@ -22,7 +45,23 @@ export default function App() {
   return (
     <>
       <HeartCursor />
-      <main className={`page page--${phase}`}>
+      <main className={`page page--${phase} weather--${weather}`}>
+      <div className={`weather-layer weather-layer--${weather}`} aria-hidden="true" />
+      <Rain weather={weather} />
+      <nav className="weather-picker" aria-label="Choose the atmosphere">
+        <span>THE SKY</span>
+        {["clear", "rain", "snow"].map((mode) => (
+          <button
+            key={mode}
+            type="button"
+            className={weather === mode ? "active" : ""}
+            onClick={() => setWeather(mode)}
+            aria-pressed={weather === mode}
+          >
+            {mode === "clear" ? "✦ Clear" : mode === "rain" ? "☂ Rain" : "❄ Snow"}
+          </button>
+        ))}
+      </nav>
       <div className="ambient" aria-hidden="true">
         <i className="glow glow--one" /><i className="glow glow--two" />
         <span className="star star--one">✦</span><span className="star star--two">✧</span>
