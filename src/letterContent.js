@@ -1,23 +1,26 @@
 // EDIT THIS FILE to personalise the letter.
 // Keep each paragraph as a separate quoted string in the array.
 export const letterContent = {
-  kicker: "A LITTLE SOMETHING, JUST FOR YOU",
+  kicker: "A LITTLE SOMETHING, JUST FOR pretyyyy pahul",
   introTitle: "Before you enter…",
   introText: "There is one small letter waiting for you.",
   openButton: "Open your letter 💌",
   openingLabel: "Opening your letter…",
   whisper: "A little patience…",
   paperEyebrow: "THE FIRST PAGE",
-  date: "A day worth remembering",
-  paperLabel: "written just for you",
+  date: "ITSSSS PARULLL BDAYYYY",
+  paperLabel: "HAPPY HAPPY HAPPPYYY HAPPYYY",
   paragraphs: [
-    "Hey you…",
-    "I wanted to make something small, thoughtful, and a little different for you.",
-    "So here it is: a little letter, tucked inside an envelope, waiting for you to open it.",
-    "I hope these words bring a smile to your face. Take your time reading them.",
-    "And most importantly, I hope you know how appreciated you are."
+    "Hey gudiyaaa",
+    "happy happyyy birthdayyy pahuulll",
+    "so abhi tak probably aap mujhe nhi jaantee, but I know you. But aapko mera naam jarur pata hainnn hehehe.",
+    "so maine aapki pics dekhi wo jo aapki pyaari didi ne click kri hain... and usme aap itne pretty lag rhe ho.. aapki hasi is like a rainbow.",
+    "sorry main aapko koi gift nhi de pa paaunga but I hope ye letter, mera chota buddhu sa effort aapko achhe lage",
+    "aapki didi ke shabo se aap to just like a fairy lagti ho, I just hope GOD ji that he always keeps that smile on your face aur aap hamesha aise hi rehte rhe",
+    "so again happy birthdayy to the prettiest fairy in the world, khoob maze kro, khoob enjoy kro and keeep shining and laughinggg",
+    
   ],
-  signatureLine: "with a little warmth,",
-  signatureName: "someone who cares",
+  signatureLine: "hasteeee rahooo",
+  signatureName: "mera naam jante ho hehehe",
   finalButton: "That's all for now 🌙"
 };
