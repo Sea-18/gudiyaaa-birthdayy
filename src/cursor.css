@@ -8,7 +8,7 @@
   font-size: 18px;
   line-height: 1;
   transform: translate(-50%, -50%);
-  filter: drop-shadow(0 0 6px rgba(210, 155, 255, .7));
+  filter: drop-shadow(0 0 6px rgba(255, 130, 190, .7));
   animation: heartFloat .9s linear forwards;
 }
 
