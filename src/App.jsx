@@ -101,11 +101,33 @@ export default function App() {
               <div><p>{copy.paperEyebrow}</p><small>{copy.date}</small></div>
               <span>{copy.paperLabel}</span>
             </header>
-            <div className="letter-copy">
+                        <div className="letter-copy">
               {copy.paragraphs.map((paragraph, index) =>
                 <p key={index} style={{ "--line": index }}>{paragraph}</p>
               )}
             </div>
+
+            <div className="letter-photo-container">
+
+  <div className="photo-thread" aria-hidden="true">
+    <svg viewBox="0 0 600 150" preserveAspectRatio="none">
+      <path d="M 75 65 Q 180 115 300 65 Q 420 15 525 65" />
+    </svg>
+  </div>
+
+  <div className="polaroid polaroid--one">
+    <img src="/letter-photo-1.jpg" alt="A little memory" />
+  </div>
+
+  <div className="polaroid polaroid--two">
+    <img src="/letter-photo-2.jpg" alt="Another little memory" />
+  </div>
+
+  <div className="polaroid polaroid--three">
+    <img src="/letter-photo-3.jpg" alt="One more little memory" />
+  </div>
+
+</div>
             <footer>
               <div className="signature">
                 <span>{copy.signatureLine}</span><strong>{copy.signatureName}</strong>
