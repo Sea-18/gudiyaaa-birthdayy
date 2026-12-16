@@ -15,9 +15,9 @@ export const letterContent = {
     "happy happyyy birthdayyy pahuulll",
     "so abhi tak probably aap mujhe nhi jaantee, but I know you. But aapko mera naam jarur pata hainnn hehehe.",
     "so maine aapki pics dekhi wo jo aapki pyaari didi ne click kri hain... and usme aap itne pretty lag rhe ho.. aapki hasi is like a rainbow.",
-    "sorry main aapko koi gift nhi de pa paaunga but I hope ye letter, mera chota buddhu sa effort aapko achhe lage",
-    "aapki didi ke shabo se aap to just like a fairy lagti ho, I just hope GOD ji that he always keeps that smile on your face aur aap hamesha aise hi rehte rhe",
-    "so again happy birthdayy to the prettiest fairy in the world, khoob maze kro, khoob enjoy kro and keeep shining and laughinggg",
+    "sorry main aapko koi gift nhi de pa paaunga but I hope ye letter, mera chota buddhu sa effort aapko achhe lage.",
+    "aapki didi ke shabdo se aap to just like a fairy lagte ho, I just hope GOD ji that he always keeps that smile on your face aur aap hamesha aise hi rehte rhe.",
+    "so again happy birthdayy to the prettiest fairy in the world, khoob maze kro, khoob enjoy kro and keeep shining and laughinggg.",
     
   ],
   signatureLine: "hasteeee rahooo",
