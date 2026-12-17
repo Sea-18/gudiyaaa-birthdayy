@@ -8,7 +8,7 @@ export const letterContent = {
   openingLabel: "Opening your letter…",
   whisper: "A little patience…",
   paperEyebrow: "THE FIRST PAGE",
-  date: "ITSSSS PARULLL BDAYYYY",
+  date: "ITSSSS PAHULLL BDAYYYY",
   paperLabel: "HAPPY HAPPY HAPPPYYY HAPPYYY",
   paragraphs: [
     "Hey gudiyaaa",
